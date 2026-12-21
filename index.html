@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ru" data-theme="dark">
 <head>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Поздравление от Дильдоры</title>
@@ -2890,7 +2892,11 @@ html[data-theme="light"] .toast {
 
   init();
 })();
-
+const tg = window.Telegram?.WebApp;
+  if (tg) {
+    tg.ready();
+    tg.expand();
+  }
 </script>
 </body>
 </html>
